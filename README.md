@@ -1,13 +1,13 @@
- Responsive Navigation Bar
+ ##Responsive Navigation Bar
 
 A simple and responsive navigation bar built with HTML and CSS.
 
- Features
+##Features
 - Responsive design
 - Clean and simple layout
 - User-friendly navigation
 
- Technologies
+##Technologies
 - HTML5
 - CSS3
 
