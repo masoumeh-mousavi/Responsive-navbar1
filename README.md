@@ -13,3 +13,7 @@ A simple and responsive navigation bar built with HTML and CSS.
 
 ## About
 This project was created to practice front-end development and build responsive web interfaces.
+
+## Live Demo
+
+[View Live Demo](https://masoumeh-mousavi.github.io/Responsive-navbar1/)
